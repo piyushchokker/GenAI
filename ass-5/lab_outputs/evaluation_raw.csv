@@ -1,0 +1,72 @@
+Topic,Model,Output,Relevance,Readability,Usefulness,Notes
+recursion,Base,"Use the recursion keyword to define a new type of recursion.
+
+Example:
+
+class Recursion { public: Recursion(int i) { return i; } public: Recursion(int i)",,,,
+recursion,Adapted,"Use the recursion keyword to define a new variable.
+
+Example:
+
+var recursion = require ( ' recursion ' ); var recursion. create ( ' foo ' , function ( err , next ) {",,,,
+matrices,Base,"Use the matrices to create a matrix of the same size as the input.
+
+The following matrix is a matrix of the same size as the input.
+
+The following matrix is a matrix of the same size as",,,,
+matrices,Adapted,Use the matrix as a starting point.,,,,
+binary search,Base,"Use the search box to find the search term you want to search for.
+
+Study tip: Use the search box to find the search term you want to search for.
+
+Study tip: Use the search box to",,,,
+binary search,Adapted,Use the search box at the top of the page to find the search term.,,,,
+hash tables,Base,"Use the hash table to find the most common hash tables.
+
+The hash table is a set of tables that are used to store the data in a database. The table is used to store the data in a database.",,,,
+hash tables,Adapted,Use the hash table to find the most common table.,,,,
+pointers,Base,"Use the following to get the most out of your pointers.
+1. Use the following to get the most out of your pointers. 2. Use the following to get the most out of your pointers. 3. Use the",,,,
+pointers,Adapted,"Use the pointer to store the value of a pointer.
+Study tip: Use the pointer to store the value of a pointer.",,,,
+dynamic programming,Base,"Use the ""C"" word to describe the program.
+Study tip: Use the ""C"" word to describe the program.
+Study tip: Use the ""C"" word to describe the program.
+Study tip:",,,,
+dynamic programming,Adapted,Use the following to create a new project.,,,,
+graph traversal,Base,"use the graph traversal to traverse a graph.
+
+Abstract
+
+This paper presents a simple and elegant way to traverse a graph. The graph traversal is a simple and elegant way to traverse a graph. The graph",,,,
+graph traversal,Adapted,"Use the graph traversal to traverse a graph.
+
+Topics: graph traversal, graph traversal, graph traversal, graph traversal, graph traversal, graph traversal, graph traversal, graph traversal",,,,
+normalization,Base,"Use the ""normalization"" option to change the default value of the ""normalization"" value.
+
+The default value of the ""normalization"" value. The default value of the ""normalization"" value. The",,,,
+normalization,Adapted,"Use the ""normalization"" command to change the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of",,,,
+regular expressions,Base,"Use regular expressions to find the right word.
+
+This is a very simple example of a regular expression.
+
+import { ' regex ' , ' regex.h ' } from ' regex ' ; import { ' regex",,,,
+regular expressions,Adapted,"Use regular expressions instead of strings.
+
+This is a simple example of a regular expression.
+
+import { String } from ' ./foo.txt ' ; import { String } from ' ./foo.txt/foo",,,,
+big-O notation,Base,"Use the following notation to write the following:
+
+A = A + B
+
+A = A + B
+
+A = A + B
+
+A = A + B
+
+A = A + B",,,,
+big-O notation,Adapted,"Use the following notation to write the following:
+
+1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.",,,,

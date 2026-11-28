@@ -1,0 +1,72 @@
+Topic,Model,Output,Relevance,Readability,Usefulness,Notes,Total
+recursion,Base,"Use the recursion keyword to define a new type of recursion.
+
+Example:
+
+class Recursion { public: Recursion(int i) { return i; } public: Recursion(int i)",1,1,0,,2
+recursion,Adapted,"Use the recursion keyword to define a new variable.
+
+Example:
+
+var recursion = require ( ' recursion ' ); var recursion. create ( ' foo ' , function ( err , next ) {",1,1,0,,2
+matrices,Base,"Use the matrices to create a matrix of the same size as the input.
+
+The following matrix is a matrix of the same size as the input.
+
+The following matrix is a matrix of the same size as",1,1,0,,2
+matrices,Adapted,Use the matrix as a starting point.,1,2,0,,3
+binary search,Base,"Use the search box to find the search term you want to search for.
+
+Study tip: Use the search box to find the search term you want to search for.
+
+Study tip: Use the search box to",0,1,0,,1
+binary search,Adapted,Use the search box at the top of the page to find the search term.,0,1,0,Failure analysis: interprets search as a website search box; off-topic for binary search.,1
+hash tables,Base,"Use the hash table to find the most common hash tables.
+
+The hash table is a set of tables that are used to store the data in a database. The table is used to store the data in a database.",1,1,0,,2
+hash tables,Adapted,Use the hash table to find the most common table.,1,1,0,,2
+pointers,Base,"Use the following to get the most out of your pointers.
+1. Use the following to get the most out of your pointers. 2. Use the following to get the most out of your pointers. 3. Use the",0,1,0,,1
+pointers,Adapted,"Use the pointer to store the value of a pointer.
+Study tip: Use the pointer to store the value of a pointer.",1,1,0,,2
+dynamic programming,Base,"Use the ""C"" word to describe the program.
+Study tip: Use the ""C"" word to describe the program.
+Study tip: Use the ""C"" word to describe the program.
+Study tip:",0,0,0,,0
+dynamic programming,Adapted,Use the following to create a new project.,0,2,0,Failure analysis: suggests creating a project; not relevant to dynamic programming.,2
+graph traversal,Base,"use the graph traversal to traverse a graph.
+
+Abstract
+
+This paper presents a simple and elegant way to traverse a graph. The graph traversal is a simple and elegant way to traverse a graph. The graph",1,1,0,,2
+graph traversal,Adapted,"Use the graph traversal to traverse a graph.
+
+Topics: graph traversal, graph traversal, graph traversal, graph traversal, graph traversal, graph traversal, graph traversal, graph traversal",1,1,0,,2
+normalization,Base,"Use the ""normalization"" option to change the default value of the ""normalization"" value.
+
+The default value of the ""normalization"" value. The default value of the ""normalization"" value. The",1,1,0,,2
+normalization,Adapted,"Use the ""normalization"" command to change the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of",1,1,0,,2
+regular expressions,Base,"Use regular expressions to find the right word.
+
+This is a very simple example of a regular expression.
+
+import { ' regex ' , ' regex.h ' } from ' regex ' ; import { ' regex",2,1,1,,4
+regular expressions,Adapted,"Use regular expressions instead of strings.
+
+This is a simple example of a regular expression.
+
+import { String } from ' ./foo.txt ' ; import { String } from ' ./foo.txt/foo",1,2,1,,4
+big-O notation,Base,"Use the following notation to write the following:
+
+A = A + B
+
+A = A + B
+
+A = A + B
+
+A = A + B
+
+A = A + B",1,1,0,,2
+big-O notation,Adapted,"Use the following notation to write the following:
+
+1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.",1,1,0,,2

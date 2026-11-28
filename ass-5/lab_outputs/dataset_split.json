@@ -1,0 +1,87 @@
+{
+  "course": "ETMMGA304 - Generative AI and Its Applications",
+  "project": "Study Tip Generator",
+  "dataset_source": "16 topic-tip pairs authored for this project; no external or personal data, as documented in the capstone report.",
+  "instructor_approval": "The report recommends instructor approval of the examples.",
+  "training_pairs": [
+    {
+      "topic": "graphs",
+      "tip": "Sketch a graph, then mark a path through three vertices."
+    },
+    {
+      "topic": "Python loops",
+      "tip": "Trace a loop by writing the counter after each step."
+    },
+    {
+      "topic": "fractions",
+      "tip": "Draw equal parts and label the fraction you shaded."
+    },
+    {
+      "topic": "sets",
+      "tip": "Draw a Venn diagram and label the intersection."
+    },
+    {
+      "topic": "sorting",
+      "tip": "Sort five values by hand and record each swap."
+    },
+    {
+      "topic": "probability",
+      "tip": "List the outcomes of two coin tosses before counting."
+    },
+    {
+      "topic": "functions",
+      "tip": "Write the input and output of a function in a two-column table."
+    },
+    {
+      "topic": "stacks",
+      "tip": "Push and pop five cards by hand to see last in, first out."
+    },
+    {
+      "topic": "queues",
+      "tip": "Line up five items and remove them from the front one by one."
+    },
+    {
+      "topic": "linked lists",
+      "tip": "Draw boxes and arrows, then redraw them after inserting a node."
+    },
+    {
+      "topic": "trees",
+      "tip": "Draw a small tree and label the root, parent and children."
+    },
+    {
+      "topic": "SQL joins",
+      "tip": "Write two tiny tables and match their rows by hand first."
+    },
+    {
+      "topic": "variables",
+      "tip": "Write a variable name on a card and change the value inside."
+    },
+    {
+      "topic": "conditionals",
+      "tip": "List three inputs and trace which branch each one takes."
+    },
+    {
+      "topic": "algebra",
+      "tip": "Solve one step at a time and check by substituting the answer."
+    },
+    {
+      "topic": "statistics",
+      "tip": "Calculate the mean of five numbers by hand before using code."
+    }
+  ],
+  "held_out_topics": [
+    "recursion",
+    "matrices",
+    "binary search",
+    "hash tables",
+    "pointers",
+    "dynamic programming",
+    "graph traversal",
+    "normalization",
+    "regular expressions",
+    "big-O notation"
+  ],
+  "training_pair_count": 16,
+  "held_out_topic_count": 10,
+  "split_note": "Held-out topics are excluded from training; the report notes possible related-topic overlap."
+}
